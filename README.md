@@ -1,4 +1,6 @@
-# MetricMesh
+# MetricMesh: Time-Series Anomaly Detection Platform
+
+[![CI](https://github.com/anandtopu/metricmesh/actions/workflows/ci.yml/badge.svg)](https://github.com/anandtopu/metricmesh/actions/workflows/ci.yml)
 
 A distributed time-series anomaly detection platform built with Python.
 Ingests metrics via FastAPI, stores them in TimescaleDB, and runs three
@@ -178,3 +180,9 @@ metricmesh/
 | Cyclic time encoding (sin/cos) | `detection/isolation_forest.py` |
 | Celery queue routing + beat scheduling | `workers/celery_app.py` |
 | Alert deduplication + cooldown windows | `alerting/dedup.py` |
+
+## Related projects
+
+- [Observability-in-a-Box](https://github.com/anandtopu/04-observability-in-a-box): OpenTelemetry, Prometheus, Tempo, Loki and Grafana
+- [Distributed Rate Limiter](https://github.com/anandtopu/rate-limiter): FastAPI, Redis and Lua
+- [Distributed Job Scheduler](https://github.com/anandtopu/job-scheduler): FastAPI, Cassandra and Redis
